@@ -1,16 +1,62 @@
 ---
+const pageTitle = "Riser | Vehicle Wraps & Graphics";
 ---
 
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta
+      name="description"
+      content="Custom vehicle wraps, commercial fleet graphics, and paint protection for Riser."
+    />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Primary Navigation">
+        <a href="/">Riser</a>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/services">Services &amp; Portfolio</a></li>
+          <li><a href="/pricing">Pricing &amp; FAQ</a></li>
+          <li><a href="/contact">Get a Quote</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1>Turn Every Mile Into Standout Presence</h1>
+        <p>
+          Placeholder hero copy for Riser. Full color changes, commercial fleet
+          branding, and precision vinyl installations built to last.
+        </p>
+        <a href="/contact">Start Your Quote</a>
+        <a href="/services">Explore Services</a>
+      </section>
+
+      <section>
+        <h2>Core Services</h2>
+        <ul>
+          <li>
+            <h3>Full &amp; Partial Wraps</h3>
+            <p>Placeholder description for color changes and custom graphics.</p>
+          </li>
+          <li>
+            <h3>Commercial Fleet Branding</h3>
+            <p>Placeholder description for vans, trucks, and work vehicles.</p>
+          </li>
+          <li>
+            <h3>Detailing, Prep &amp; Finish Options</h3>
+            <p>Placeholder description for paint prep, specialty vinyl, and care.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; {new Date().getFullYear()} Riser. All rights reserved.</p>
+    </footer>
+  </body>
 </html>
